@@ -1,3 +1,4 @@
+/- SPDX-License-Identifier: MIT -/
 import MUBTriples.Basic
 import MUBTriples.NormalForm
 import MUBTriples.Symmetry
@@ -5,6 +6,7 @@ import MUBTriples.Statement
 import MUBTriples.KnownTriples
 import MUBTriples.Score
 import MUBTriples.Assembly
+import MUBTriples.Tao.NoThird
 import MUBTriples.ScoreFormula
 import MUBTriples.Contraction
 import MUBTriples.Recognition.Flatness
