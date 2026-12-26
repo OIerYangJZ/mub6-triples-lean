@@ -1,3 +1,4 @@
+/- SPDX-License-Identifier: MIT -/
 import MUBTriples
 
 /-! Axiom check for the main results.  Run with `lake env lean scripts/PrintAxioms.lean`
@@ -8,6 +9,8 @@ after `lake build`.  Expected output for every declaration:
 #print axioms MUBTriples.no_four_mubs
 #print axioms MUBTriples.no_four_mubs_of_classification
 #print axioms MUBTriples.every_mubTriple_hasOrder3Symmetry
+#print axioms MUBTriples.taoNoThird
+#print axioms MUBTriples.TripleCertificate.ofCoverAndClassification
 #print axioms MUBTriples.tripleClassification_of_certificate
 #print axioms MUBTriples.symmetricRecognition
 #print axioms MUBTriples.ΓF_exp_eq_ΓFpaper
